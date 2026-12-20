@@ -1,0 +1,47 @@
+[
+  {
+    "id": "31a12f5c-c3e4-4746-a72d-10e895fd707f",
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "year": 2016,
+    "rating": 8.2,
+    "createdAt": "2026-12-20T17:37:29.559Z",
+    "updatedAt": "2026-12-20T17:37:29.559Z"
+  },
+  {
+    "id": "c50e45c0-30ac-4398-859b-31154d3836fc",
+    "title": "Dune",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "rating": 8,
+    "createdAt": "2026-12-20T17:37:29.559Z",
+    "updatedAt": "2026-12-20T17:37:29.559Z"
+  },
+  {
+    "id": "62c4d4d1-d81f-4460-ab83-28f3675d3693",
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 8.6,
+    "createdAt": "2026-12-20T17:37:29.559Z",
+    "updatedAt": "2026-12-20T17:37:29.559Z"
+  },
+  {
+    "id": "c1fb6db5-b2ea-4e19-bde9-1a00e11222b4",
+    "title": "The Grand Budapest Hotel",
+    "genre": "Comedy",
+    "year": 2014,
+    "rating": 8.1,
+    "createdAt": "2026-12-20T17:37:29.559Z",
+    "updatedAt": "2026-12-20T17:37:29.559Z"
+  },
+  {
+    "id": "25df67bc-af76-4571-84cf-0c9b2271769a",
+    "title": "Whiplash",
+    "genre": "Drama",
+    "year": 2014,
+    "rating": 8.5,
+    "createdAt": "2026-12-20T17:37:29.559Z",
+    "updatedAt": "2026-12-20T17:37:29.559Z"
+  }
+]
